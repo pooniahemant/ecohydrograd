@@ -6,7 +6,7 @@ authors:
   - family-names: Poonia
     given-names: Hemant
     affiliation: Indian Institute of Technology Gandhinagar
-repository-code: "https://github.com/pooniahemant/diff_hydro"
+repository-code: "https://github.com/pooniahemant/ecohydrograd"
 url: "https://pooniahemant.github.io/ecohydrograd.html"
 abstract: "Research implementation of a differentiable, closed rainfall-runoff model with snow, active root-zone storage, groundwater and learned routing."
 keywords:

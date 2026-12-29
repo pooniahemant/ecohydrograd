@@ -30,4 +30,4 @@ The original report also gives median MOD16 annual ET NSE 0.709 and median regio
 
 ## Figure provenance
 
-Curated original PNGs were copied unchanged from the archived WRR reproducibility export. NSE/KGE maps clip values for presentation; consult the source tables for unmodified values. See [archive](https://github.com/pooniahemant/diff_hydro/tree/archive/pre-cleanup-20261205/WRR_paper_export/reproducibility_bundle) for the original figures, reports and evaluation scripts. No model retraining or new empirical results were generated during this cleanup.
+Curated original PNGs were copied unchanged from the archived WRR reproducibility export. NSE/KGE maps clip values for presentation; consult the source tables for unmodified values. See [archive](https://github.com/pooniahemant/ecohydrograd/tree/archive/pre-cleanup-20261205/WRR_paper_export/reproducibility_bundle) for the original figures, reports and evaluation scripts. No model retraining or new empirical results were generated during this cleanup.

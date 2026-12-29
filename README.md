@@ -59,8 +59,8 @@ The public model name is EcoHydroGrad. The existing `ECHO_model/` directory, `ec
 Python 3.10+ recommended. Install dependencies and run the existing five-basin demonstration on CPU:
 
 ```bash
-git clone https://github.com/pooniahemant/diff_hydro.git
-cd diff_hydro/ECHO_model
+git clone https://github.com/pooniahemant/ecohydrograd.git
+cd ecohydrograd/ECHO_model
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -83,7 +83,7 @@ LICENSES/       Original upstream terms and scoped MIT grant
 CITATION.cff    Research software citation
 ```
 
-Older experiments, manuscript exports, duplicated plots and large diagnostics remain on the [pre-cleanup archive branch](https://github.com/pooniahemant/diff_hydro/tree/archive/pre-cleanup-20261205). The curated branch does not alter the model equations or reported numbers. The original export reports prior smoke testing; this repository reorganization has not independently rerun the training.
+Older experiments, manuscript exports, duplicated plots and large diagnostics remain on the [pre-cleanup archive branch](https://github.com/pooniahemant/ecohydrograd/tree/archive/pre-cleanup-20261205). The curated branch does not alter the model equations or reported numbers. The original export reports prior smoke testing; this repository reorganization has not independently rerun the training.
 
 ## Citation and license
 
